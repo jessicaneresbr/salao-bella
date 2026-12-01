@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Salão Bella — beleza, autoestima e cuidado em João Pinheiro, MG.">
+  <title>Salão Bella | Beleza, autoestima e você</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600&family=Parisienne&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#inicio" aria-label="Salão Bella, início">
+      <span class="brand-script">Salão <strong>Bella</strong></span>
+      <span class="brand-tag">BELEZA · AUTOESTIMA · VOCÊ</span>
+    </a>
+    <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false">☰</button>
+    <nav class="nav">
+      <a class="active" href="#inicio">Início</a>
+      <a href="#servicos">Serviços</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#contato">Contato</a>
+    </nav>
+    <a class="header-cta" href="https://wa.me/5538998765432" target="_blank" rel="noopener">◉ &nbsp; Chamar no WhatsApp</a>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-copy">
+        <p class="eyebrow">UM MOMENTO SÓ SEU</p>
+        <h1>Realce sua beleza,<br>cuide de <em>você.</em></h1>
+        <p class="hero-text">Beleza de verdade é se sentir bem. No Salão Bella, você encontra cuidados personalizados e um atendimento feito com carinho.</p>
+        <a class="button button-rose" href="https://wa.me/5538998765432?text=Ol%C3%A1%21%20Gostaria%20de%20agendar%20um%20hor%C3%A1rio." target="_blank" rel="noopener">◉ &nbsp; Agendar seu horário</a>
+        <p class="hero-location">João Pinheiro <span>·</span> Minas Gerais</p>
+      </div>
+      <div class="hero-photo">
+        <img src="assets/cabelo-salao.jpg" alt="Cabelo longo castanho com luzes em ambiente de salão">
+        <span class="photo-note">Seu momento<br>de se cuidar.</span>
+      </div>
+    </section>
+
+    <section class="services section-light" id="servicos">
+      <div class="section-heading">
+        <span></span><h2>Nossos serviços</h2><span></span>
+      </div>
+      <p class="section-intro">Tudo pensado para você se sentir ainda mais bonita.</p>
+      <div class="service-grid">
+        <a class="service-card" href="#contato"><span class="service-icon">✂</span><strong>Cortes femininos</strong><small>Do clássico ao moderno</small></a>
+        <a class="service-card" href="#contato"><span class="service-icon">♧</span><strong>Escova e finalização</strong><small>Leveza e movimento</small></a>
+        <a class="service-card" href="#contato"><span class="service-icon">✧</span><strong>Coloração e mechas</strong><small>Cor na medida certa</small></a>
+        <a class="service-card" href="#contato"><span class="service-icon">❀</span><strong>Tratamentos capilares</strong><small>Cuidado de dentro para fora</small></a>
+        <a class="service-card" href="#contato"><span class="service-icon">♡</span><strong>Manicure e pedicure</strong><small>Detalhes que fazem diferença</small></a>
+      </div>
+    </section>
+
+    <section class="about" id="sobre">
+      <div class="about-photo"><img src="assets/interior-salao.jpg" alt="Ambiente acolhedor de salão de beleza"></div>
+      <div class="about-copy">
+        <p class="eyebrow">MAIS QUE BELEZA</p>
+        <h2>Um espaço para<br><em>se sentir bem.</em></h2>
+        <p>Cada pessoa tem sua beleza. Nosso trabalho é valorizar aquilo que faz você ser única, com atenção aos detalhes e cuidado em cada atendimento.</p>
+        <ul>
+          <li>Atendimento personalizado</li>
+          <li>Ambiente acolhedor</li>
+          <li>Cuidado em cada detalhe</li>
+        </ul>
+      </div>
+      <p class="handwritten">Sua beleza,<br>nossa prioridade. ♡</p>
+    </section>
+
+    <section class="contact section-light" id="contato">
+      <div>
+        <span class="contact-label">VENHA NOS VISITAR</span>
+        <h2>Seu próximo momento<br>de cuidado começa aqui.</h2>
+      </div>
+      <div class="contact-details">
+        <p><span>⌖</span><strong>João Pinheiro – MG</strong><small>Estamos pertinho de você</small></p>
+        <p><span>☎</span><strong>(38) 9 9876-5432</strong><small>Contato e agendamentos</small></p>
+        <a class="button button-dark" href="https://wa.me/5538998765432" target="_blank" rel="noopener">◉ &nbsp; Chamar no WhatsApp</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a class="footer-brand" href="#inicio">Salão <strong>Bella</strong></a>
+    <p>Beleza · Autoestima · Você</p>
+    <div class="footer-social"><a href="#" aria-label="Instagram">Instagram</a><a href="#" aria-label="Facebook">Facebook</a></div>
+    <small>© 2026 Salão Bella. Projeto demonstrativo.</small>
+  </footer>
+  <script>
+    const toggle = document.querySelector('.menu-toggle');
+    const nav = document.querySelector('.nav');
+    toggle.addEventListener('click', () => {
+      const open = nav.classList.toggle('is-open');
+      toggle.setAttribute('aria-expanded', String(open));
+    });
+    nav.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
+      nav.classList.remove('is-open');
+      toggle.setAttribute('aria-expanded', 'false');
+    }));
+  </script>
+</body>
+</html>
